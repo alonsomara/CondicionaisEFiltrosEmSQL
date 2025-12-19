@@ -1,0 +1,1 @@
+- Módulo em que aborda filtros e condicionais: Where: And, Or, Not; In, Between, Like; Is Null, Not Null, Trim; If e Case.
